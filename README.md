@@ -4,9 +4,14 @@ Theme wallpapers for my desktop — the per-theme background sets my
 [dotfiles](https://github.com/saifulapm/dotfiles) shell fetches at
 `chezmoi apply` time.
 
-This repo exists so a machine does not have to download the whole
-[omarchy](https://github.com/basecamp/omarchy) source tree (a ~200 MB tarball)
-just to get ~100 MB of images out of it.
+This repo exists so the wallpapers are mine to add to and remove from, instead
+of arriving as a pinned slice of somebody else's source tree. Machines used to
+fetch the whole [omarchy](https://github.com/basecamp/omarchy) tarball and
+discard everything but `themes/*/backgrounds/*`.
+
+It is a modest bandwidth win and an honest one: these images are most of what
+omarchy's tarball weighs — 111 MB there against 99 MB here, about 11% — so the
+reason to split them out is control, not download size.
 
 ## Layout
 

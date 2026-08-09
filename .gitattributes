@@ -1,0 +1,7 @@
+# Images are binary: never newline-normalize them, never try to diff them.
+*.jpg  binary
+*.jpeg binary
+*.png  binary
+*.gif  binary
+*.bmp  binary
+*.webp binary

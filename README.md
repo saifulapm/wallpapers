@@ -54,3 +54,9 @@ The theme backgrounds are mirrored verbatim from
 which ships them under the MIT license — see `LICENSE`, kept verbatim with its
 copyright notice. Nothing here is my own photography; this repo is a mirror
 kept for install-time convenience.
+
+The `starship/` set is the exception to that licence. It came later, from
+omarchy's [`d38b70c3`](https://github.com/basecamp/omarchy/commit/d38b70c3c2d7c10a52f4234dbeb6a04be8f900c7),
+whose commit says the photographs remain copyright SpaceX and are not
+covered by MIT. Omarchy adapted the theme from Erik Johansson's
+[Starship To Orbit](https://github.com/erikrjohansson/omarchy-starship-to-orbit-theme).
